@@ -52,6 +52,10 @@
 1. JSONの詳しい使い方
     - 構造が不定のデータの扱い
     - [データ互換性](https://zenn.dev/hsaki/articles/go-convert-json-struct)
+1. Google App Engineで動かす
+    - デプロイ
+    - デバッグ
+    - バージョニング
 
 ### アーキテクト
 
