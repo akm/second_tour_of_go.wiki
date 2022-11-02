@@ -55,12 +55,28 @@
 
 ### アーキテクト
 
+- ビルド
+    - Makefile
+    - その他？
 - 環境構築
     - 環境の違いを統合
         - 本番環境
         - ステージング環境
         - ローカル環境
         - テスト環境
+        - CI環境(GitHub Actions等)
     - Docker Compose
     - 環境変数の使い方
-    
+- 本番環境
+    - アプリケーションサーバー
+        - Google App Engine
+        - Google Cloud Run
+    - データベース
+        - Cloud SQL
+            - MySQL
+            - PostgreSQL
+        - Datastore
+    - 非同期処理
+        - Cloud Tasks(App Engineと一緒に使う)
+        - Cloud Pub/Sub
+        - Cloud Functions
