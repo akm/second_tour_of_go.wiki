@@ -62,6 +62,9 @@
 - ビルド
     - Makefile
     - その他？
+1. 非同期処理
+    - [Cloud Tasks vs Cloud Pub/Sub](https://cloud.google.com/tasks/docs/comp-pub-sub?hl=ja)
+    - [Cloud Tasks + AppEngine](https://cloud.google.com/tasks/docs/creating-appengine-tasks?hl=ja)
 - 環境構築
     - 環境の違いを統合
         - 本番環境
